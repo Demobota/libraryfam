@@ -89,7 +89,7 @@ button#rempop{
     background-color: black;
     color: azure;
     display: grid;
-    grid-template-rows: repeat(1fr,10);
+    grid-template-rows: repeat(1fr,12);
     border-radius:30px;
 }
 .popup>form>label{

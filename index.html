@@ -9,7 +9,7 @@
 <body>
     <div class="popup">
         <button id="rempop" onclick="popupy()">X</button>
-        <form action="">
+        <form id="popuper" action="">
             <label for="bookname">Book Name:</label>
             <input id="bookname" type="text">
             <label for="cover">enter img cover</label>
@@ -24,6 +24,7 @@
 
             <label for="description">Description:</label>
             <input type="text" id="description">
+            <button id="sbmtbook" onclick="addbook(event)">Add</button>
         </form>
     </div>
     <h1 id="title">Fambooks</h1>
