@@ -4,8 +4,29 @@
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
+body{
+    background-color: #D3DAD9;
+}
+#title{
+display: block;
+padding: 20px;
+width: 100%;
+background-color: grey;
+font-family: 'Times New Roman', Times, serif;
+font-size: 4rem;
+text-align: center;
+border: black 3px solid;
+border-radius: 0 20px;
+margin-bottom: 20px;
+}
+#container{
+    display: flex;
+    width: 100vw;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
 .book{
-    position: relative;
     display: grid;
     place-items: center;
     width: 300px;
@@ -19,6 +40,9 @@
     cursor: pointer;
     grid-template-rows: 5fr 1fr 1fr 1fr;
 }
+    .book:hover{
+        background-color: grey;
+    }
 .book img{
     border-radius: 20px;
     height: 200px;
