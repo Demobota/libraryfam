@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.book{
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    background: whitesmoke;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border: black 2px solid;
+    cursor: pointer;
+    grid-template-rows: 5fr 1fr 1fr 1fr;
+}
+.book img{
+    border-radius: 20px;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.5s;}
