@@ -7,7 +7,25 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="popup">
+        <button id="rempop" onclick="popupy()">X</button>
+        <form action="">
+            <label for="bookname">Book Name:</label>
+            <input id="bookname" type="text">
+            <label for="cover">enter img cover</label>
+            <input type="file" id="cover" accept="image/*">
+            <label id="pagesread">Pages Read:</label>
+            <input id="pagesread" type="number">
+            <label for="totalpages">Total Pages:</label>
+            <input id="totalpages" type="number">
 
+            <label for="author">Author:</label>
+            <input id="author" type="text">
+
+            <label for="description">Description:</label>
+            <input type="text" id="description">
+        </form>
+    </div>
     <h1 id="title">Fambooks</h1>
     <div id="container">
         <div class="book">
@@ -28,6 +46,8 @@
             <h3 class="book-author"> البخاري</h3>
             <p class="book-description">السلام عليكم</p>
         </div>
+    </div>
+        <button id="addbook"onclick="popupy()">+</button>
             <script src="script.js"></script>
 </body>
 </html>

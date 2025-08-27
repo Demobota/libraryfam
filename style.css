@@ -6,6 +6,7 @@
 }
 body{
     background-color: #D3DAD9;
+    position: relative;
 }
 #title{
 display: block;
@@ -29,8 +30,8 @@ margin-bottom: 20px;
 .book{
     display: grid;
     place-items: center;
-    width: 300px;
-    height: 400px;
+    width: 400px;
+    height: 600px;
     border-radius: 20px;
     background: whitesmoke;
     border-radius: 10px;
@@ -45,6 +46,54 @@ margin-bottom: 20px;
     }
 .book img{
     border-radius: 20px;
-    height: 200px;
+    height: 300px;
     object-fit: cover;
     transition: 0.5s;}
+button#addbook{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    margin:10px;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+}
+button#rempop{
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-color: red;
+    margin:10px;
+    top: 0;
+    left: 0;
+    border-radius: 5px;
+}
+.popup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(2deg);
+    z-index: 1000;
+    background-color: grey;
+    width: 400px;
+    height: 400px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 20px;
+}
+.popup form{
+    width:300px;
+    height:400px;
+    background-color: black;
+    color: azure;
+    display: grid;
+    grid-template-rows: repeat(1fr,10);
+    border-radius:30px;
+}
+.popup>form>label{
+    text-align: center;
+    padding: 6px;
+    
+}
