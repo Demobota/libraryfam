@@ -56,12 +56,29 @@ function addbook(event) {
   const description = document.createElement('p');
   description.className = 'book-description';
   description.textContent = descriptionInput.value;
+  
+  const closebtn = document.createElement('div');
+  closebtn.className = 'rembook';
+  closebtn.textContent= 'X';
+    closebtn.onclick = function() {
+        bookDiv.remove();
+    };
 
+    // Store pages read and total pages as properties on the bookDiv
+    bookDiv.pagesRead = pagesReadInput.value;
+    bookDiv.totalPages = totalPagesInput.value;
+
+    bookDiv.appendChild(closebtn);
   bookDiv.appendChild(img);
   bookDiv.appendChild(title);
   bookDiv.appendChild(author);
   bookDiv.appendChild(description);
-
+    bookDiv.onclick= function(){
+        alert(`amount read ${bookDiv.pagesRead}/${bookDiv.totalPages}`)
+    };
   document.querySelector('#container').appendChild(bookDiv);
   popupy()
 }
+
+
+
